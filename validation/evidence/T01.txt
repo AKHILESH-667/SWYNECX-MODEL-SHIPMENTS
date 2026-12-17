@@ -1,0 +1,4 @@
+Test T01: Normal input (practice-data.csv, 24 rows)
+Input file: input/practice-data.csv
+Data rows read: 24
+Accepted: 24

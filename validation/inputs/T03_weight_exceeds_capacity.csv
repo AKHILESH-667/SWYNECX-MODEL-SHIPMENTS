@@ -1,0 +1,4 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+SHIPMENT-0001,C,6,low,93
+SHIPMENT-0002,A,120,low,82
+SHIPMENT-0003,B,13,low,53

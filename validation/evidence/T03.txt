@@ -1,0 +1,5 @@
+Test T03: Constraint violation: weight 120 kg > capacity 82 kg
+Input file: validation/inputs/T03_weight_exceeds_capacity.csv
+Data rows read: 3
+Accepted: 2
+REJECTED line 3 [SHIPMENT-0002,A,120,low,82] -> weight 120 kg exceeds vehicle capacity 82 kg

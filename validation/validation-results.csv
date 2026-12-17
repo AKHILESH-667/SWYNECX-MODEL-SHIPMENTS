@@ -1,0 +1,11 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (practice-data.csv, 24 rows)","accepted=24, rejected=0","accepted=24, rejected=0",PASS,"validation/evidence/T01.txt"
+T02,"Missing/empty input: completely empty file","fatal error containing 'empty'; no records produced","fatal error: input is empty: no header line found; accepted=0",PASS,"validation/evidence/T02.txt"
+T03,"Constraint violation: weight 120 kg > capacity 82 kg","accepted=2, rejected=1; first reason contains 'exceeds vehicle capacity' at line 3","accepted=2, rejected=1; first reason: weight 120 kg exceeds vehicle capacity 82 kg (line 3)",PASS,"validation/evidence/T03.txt"
+T04,"Missing input: header but no data rows","fatal error containing 'no data rows'; no records produced","fatal error: input has a header but no data rows; accepted=0",PASS,"validation/evidence/T04.txt"
+T05,"Missing value: blank weight field","accepted=2, rejected=1; first reason contains 'empty (missing value)' at line 3","accepted=2, rejected=1; first reason: field 'weight' is empty (missing value) (line 3)",PASS,"validation/evidence/T05.txt"
+T06,"Invalid values: negative weight, zone D, priority 'urgent', weight 'abc'","accepted=1, rejected=4; first reason contains 'greater than 0' at line 2","accepted=1, rejected=4; first reason: weight must be greater than 0 kg (line 2)",PASS,"validation/evidence/T06.txt"
+T07,"Duplicate shipment_id","accepted=1, rejected=1; first reason contains 'duplicate shipment_id' at line 3","accepted=1, rejected=1; first reason: duplicate shipment_id 'SHIPMENT-0001' (line 3)",PASS,"validation/evidence/T07.txt"
+T08,"Wrong header names","fatal error containing 'header must be'; no records produced","fatal error: header must be exactly: shipment_id,zone,weight,priority,vehicle_capacity; accepted=0",PASS,"validation/evidence/T08.txt"
+T10,"Input file does not exist","fatal error containing 'cannot open'; no records produced","fatal error: cannot open input file: validation/inputs/does_not_exist.csv; accepted=0",PASS,"validation/evidence/T10.txt"
+T09,"Totals cross-check on practice-data.csv (independent calculation)","total=221 kg; zones A=9 B=7 C=8; priorities high=10 medium=6 low=8","total=221 kg; zones A=9 B=7 C=8; priorities high=10 medium=6 low=8",PASS,"validation/evidence/T09.txt"

@@ -1,0 +1,8 @@
+Test T06: Invalid values: negative weight, zone D, priority 'urgent', weight 'abc'
+Input file: validation/inputs/T06_invalid_values.csv
+Data rows read: 5
+Accepted: 1
+REJECTED line 2 [SHIPMENT-0001,C,-4,low,93] -> weight must be greater than 0 kg
+REJECTED line 3 [SHIPMENT-0002,D,3,low,82] -> zone 'D' is not one of A, B, C
+REJECTED line 4 [SHIPMENT-0003,B,13,urgent,53] -> priority 'urgent' is not one of low, medium, high
+REJECTED line 5 [SHIPMENT-0004,B,abc,low,53] -> weight 'abc' is not a valid number

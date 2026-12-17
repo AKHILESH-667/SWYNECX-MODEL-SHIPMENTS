@@ -1,0 +1,5 @@
+Test T05: Missing value: blank weight field
+Input file: validation/inputs/T05_missing_weight.csv
+Data rows read: 3
+Accepted: 2
+REJECTED line 3 [SHIPMENT-0002,A,,low,82] -> field 'weight' is empty (missing value)

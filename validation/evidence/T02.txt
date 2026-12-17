@@ -1,0 +1,3 @@
+Test T02: Missing/empty input: completely empty file
+Input file: validation/inputs/T02_empty_file.csv
+FATAL: input is empty: no header line found

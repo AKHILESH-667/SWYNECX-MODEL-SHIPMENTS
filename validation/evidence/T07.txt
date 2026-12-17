@@ -1,0 +1,5 @@
+Test T07: Duplicate shipment_id
+Input file: validation/inputs/T07_duplicate_id.csv
+Data rows read: 2
+Accepted: 1
+REJECTED line 3 [SHIPMENT-0001,A,3,low,82] -> duplicate shipment_id 'SHIPMENT-0001'
